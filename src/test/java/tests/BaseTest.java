@@ -8,7 +8,6 @@ import org.testng.annotations.BeforeMethod;
 
 public class BaseTest {
     public WebDriver driver;
-    // WebDriverWait wait;
 
     @BeforeMethod
     public void setup() {
@@ -17,6 +16,6 @@ public class BaseTest {
 
     @AfterMethod
     public void close() {
-        // driver.quit();
+        driver.quit();
     }
 }
