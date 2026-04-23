@@ -18,6 +18,4 @@ public class LoginTest extends BaseTest{
         assertTrue(driver.findElement((By.tagName("h3"))).isDisplayed());
         assertEquals(errorText, "Epic sadface: Sorry, this user has been locked out.");
     }
-
-
 }
